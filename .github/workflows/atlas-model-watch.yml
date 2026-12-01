@@ -1,3 +1,4 @@
+# Checks watched Atlas Cloud models and emails on changes.
 name: Atlas model watch
 
 on:
