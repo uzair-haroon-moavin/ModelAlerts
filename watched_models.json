@@ -1,0 +1,6 @@
+{
+  "models": [
+    "zai-org/glm-5.3-flash",
+    "qwen/qwen3.5-flash"
+  ]
+}
