@@ -1,5 +1,4 @@
 {
   "qwen/qwen3.5-flash": "available",
-  "test/does-not-exist": "missing",
   "zai-org/glm-5.3-flash": "available"
 }
